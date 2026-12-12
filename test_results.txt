@@ -1,0 +1,16 @@
+test_explore_and_compare (test_gui.GuiSmokeTests.test_explore_and_compare) ... skipped 'PySide6/PyQtGraph unavailable'
+test_quiz_scoring_and_reset (test_gui.GuiSmokeTests.test_quiz_scoring_and_reset) ... skipped 'PySide6/PyQtGraph unavailable'
+test_all_six_presets (test_math.GrowthMathTests.test_all_six_presets) ... ok
+test_bad_inputs (test_math.GrowthMathTests.test_bad_inputs) ... ok
+test_bad_parameters (test_math.GrowthMathTests.test_bad_parameters) ... ok
+test_blocks (test_math.GrowthMathTests.test_blocks) ... ok
+test_comparison_deduplication (test_math.GrowthMathTests.test_comparison_deduplication) ... ok
+test_custom_ranges (test_math.GrowthMathTests.test_custom_ranges) ... ok
+test_intersections (test_math.GrowthMathTests.test_intersections) ... ok
+test_question_keys (test_math.GrowthMathTests.test_question_keys) ... ok
+test_grade_navigation (test_navigation.NavigationTests.test_grade_navigation) ... skipped 'PySide6/PyQtGraph unavailable'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK (skipped=3)
